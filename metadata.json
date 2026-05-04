@@ -1,0 +1,6 @@
+{
+  "name": "Clinic CRM GenAI Workflow",
+  "description": "Clinic marketing automation system with GenAI to send personalized content to different patient segments, plus a doctor/customer service chat assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
